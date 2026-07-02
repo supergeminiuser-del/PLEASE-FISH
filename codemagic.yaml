@@ -5,7 +5,8 @@ workflows:
 
     environment:
       flutter: stable
-      android_signing: false
+      # android_signing удален, так как false здесь недопустим. 
+      # Если подпись понадобится, укажите здесь имя группы: [ 'your_signing_group' ]
 
     cache:
       cache_paths: []
